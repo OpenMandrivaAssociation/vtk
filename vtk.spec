@@ -40,7 +40,7 @@
 #define beta rc1
 
 Name:		vtk
-Version:	9.7.2
+Version:	9.7.3
 Release:	%{?beta:0.%{beta}.}1
 Summary:	Toolkit for 3D computer graphics, image processing, and visualization
 License:	BSD
